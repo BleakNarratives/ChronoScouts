@@ -1,6 +1,6 @@
 # EXECUTIVE MARKET & DISTRESS SIGNAL BRIEFING
 **Scope:** National / Multi-Sector Telemetry
-**Generated:** Nov 22, 2026 - 18:25 UTC | **Source:** ChronoScouts / RootBase SEC Telemetry
+**Generated:** Nov 26, 2026 - 06:00 UTC | **Source:** ChronoScouts / RootBase SEC Telemetry
 
 ---
 
