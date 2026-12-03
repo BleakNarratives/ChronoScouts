@@ -20,5 +20,27 @@
     ],
     "confidence": 0.89,
     "timestamp": "2026-12-03T17:00:16-05:00"
+  },
+  {
+    "ticker": "GRANITE POINT MORTGAGE TRUST INC.",
+    "scout_type": "distress",
+    "severity": "CRITICAL",
+    "summary": "Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/1703644/000170364426000046/0001703644-26-000046-index.htm)",
+    "signals": [
+      "Item 3.01: exchange delisting notice"
+    ],
+    "confidence": 0.89,
+    "timestamp": "2026-12-03T16:32:17-05:00"
+  },
+  {
+    "ticker": "FACT II ACQUISITION CORP.",
+    "scout_type": "distress",
+    "severity": "CRITICAL",
+    "summary": "Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/2028935/000121390026126467/0001213900-26-126467-index.htm)",
+    "signals": [
+      "Item 3.01: exchange delisting notice"
+    ],
+    "confidence": 0.89,
+    "timestamp": "2026-12-03T16:15:16-05:00"
   }
 ]

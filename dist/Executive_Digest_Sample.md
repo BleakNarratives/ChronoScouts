@@ -1,6 +1,6 @@
 # EXECUTIVE MARKET & DISTRESS SIGNAL BRIEFING
 **Scope:** National / Multi-Sector Telemetry
-**Generated:** Dec 03, 2026 - 16:24 UTC | **Source:** ChronoScouts / RootBase SEC Telemetry
+**Generated:** Dec 03, 2026 - 16:27 UTC | **Source:** ChronoScouts / RootBase SEC Telemetry
 
 ---
 
@@ -12,6 +12,14 @@
 
 * **VENHUB GLOBAL, INC.** [CRITICAL] | *Confidence: 0.89*
   - Summary: Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/1972234/000121390026126506/0001213900-26-126506-index.htm)
+  - Flags: Item 3.01: exchange delisting notice
+
+* **GRANITE POINT MORTGAGE TRUST INC.** [CRITICAL] | *Confidence: 0.89*
+  - Summary: Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/1703644/000170364426000046/0001703644-26-000046-index.htm)
+  - Flags: Item 3.01: exchange delisting notice
+
+* **FACT II ACQUISITION CORP.** [CRITICAL] | *Confidence: 0.89*
+  - Summary: Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/2028935/000121390026126467/0001213900-26-126467-index.htm)
   - Flags: Item 3.01: exchange delisting notice
 
 ---
