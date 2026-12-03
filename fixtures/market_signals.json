@@ -1,29 +1,24 @@
 [
   {
-    "ticker": "TSLA",
+    "ticker": "BLUEFLARE, INC.",
     "scout_type": "distress",
     "severity": "CRITICAL",
-    "summary": "Debt covenant breach disclosed in 10-Q filing",
-    "signals": ["covenant breach", "liquidity strain"],
-    "confidence": 0.92,
-    "timestamp": "2026-10-12T00:00:00Z"
+    "summary": "Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/1602409/000149315226055288/0001493152-26-055288-index.htm)",
+    "signals": [
+      "Item 3.01: exchange delisting notice"
+    ],
+    "confidence": 0.89,
+    "timestamp": "2026-12-03T17:15:12-05:00"
   },
   {
-    "ticker": "NVDA",
+    "ticker": "VENHUB GLOBAL, INC.",
     "scout_type": "distress",
-    "severity": "WARNING",
-    "summary": "Custom ASIC displacement accelerating across key cloud accounts",
-    "signals": ["pricing war", "market share erosion"],
-    "confidence": 0.78,
-    "timestamp": "2026-10-12T00:00:00Z"
-  },
-  {
-    "ticker": "RBI",
-    "scout_type": "distress",
-    "severity": "WARNING",
-    "summary": "Regional bank compliance probe referenced in regulatory audit",
-    "signals": ["probe", "enhanced oversight"],
-    "confidence": 0.65,
-    "timestamp": "2026-10-12T00:00:00Z"
+    "severity": "CRITICAL",
+    "summary": "Form 8-K flagged: Item 3.01: exchange delisting notice (https://www.sec.gov/Archives/edgar/data/1972234/000121390026126506/0001213900-26-126506-index.htm)",
+    "signals": [
+      "Item 3.01: exchange delisting notice"
+    ],
+    "confidence": 0.89,
+    "timestamp": "2026-12-03T17:00:16-05:00"
   }
 ]
